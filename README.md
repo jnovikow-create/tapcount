@@ -9,6 +9,9 @@ Static site for App Store Connect **Support** and **Privacy Policy** URLs.
 | Home | https://jnovikow-create.github.io/tapcount/ |
 | **Support URL** | https://jnovikow-create.github.io/tapcount/support.html |
 | **Privacy Policy URL** | https://jnovikow-create.github.io/tapcount/privacy.html |
+| app-ads.txt (path copy) | https://jnovikow-create.github.io/tapcount/app-ads.txt |
+
+AdMob still crawls the **user-site root**: https://jnovikow-create.github.io/app-ads.txt
 
 ## Publish
 
